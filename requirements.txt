@@ -1,0 +1,8 @@
+flask
+TikTokLive
+gunicorn
+
+requests
+httpx
+TikTokLive==6.6.5
+pytchat
